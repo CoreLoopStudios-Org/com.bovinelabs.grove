@@ -1,0 +1,30 @@
+/*GridBackground {*/
+/*    --grid-background-color: #282828;*/
+/*    --line-color: rgba(193, 196, 192, 0.1);*/
+/*    --thick-line-color: rgba(193, 196, 192, 0.1);*/
+/*    --spacing:10;*/
+/*}*/
+
+QualifierElement.graphElement {
+    margin: 0;
+}
+
+ActionElement.graphElement {
+    margin: 0;
+}
+
+.entity-selected {
+    background-color: #868506;
+}
+
+.entity-selected .unity-text-element {
+    color: #222526;
+}
+
+.port.typeBoolean {
+    --port-color: #E784E4;
+}
+
+.port.typeInt32 {
+    --port-color: #E784E4;
+}

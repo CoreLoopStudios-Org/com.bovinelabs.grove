@@ -1,0 +1,26 @@
+{
+  "name": "com.bovinelabs.grove",
+  "description": "A general purpose graph package for entities.",
+  "version": "0.8.1",
+  "unity": "6000.0",
+  "displayName": "BovineLabs Grove",
+  "dependencies": {
+    "com.bovinelabs.core": "1.4.4"
+  },
+  "keywords": [
+    "DOTS",
+    "Entities",
+    "ECS",
+    "Graph"
+  ],
+  "author": {
+    "name": "BovineLabs"
+  },
+  "samples": [
+    {
+      "displayName": "Sample",
+      "description": "A working example of a graph that demonstrates the correct setup of Assembly Definitions, Context Implementation, Custom Execution and Data nodes, Runtime Systems, Editor Windows, Authoring Components and Instance Values.",
+      "path": "Sample~"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+﻿// <copyright file="Vector3Variable.cs" company="BovineLabs">
+//     Copyright (c) BovineLabs. All rights reserved.
+// </copyright>
+
+namespace BovineLabs.Grove.Authoring.Variables
+{
+    using UnityEngine;
+
+    [CreateAssetMenu(menuName = "BovineLabs/Variables/Vector3")]
+    public class Vector3Variable : Variable<Vector3>
+    {
+    }
+}
